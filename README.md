@@ -25,6 +25,7 @@ Config
 * [Kr8](https://github.com/apptio/kr8) - Opinionated Kubernetes cluster configuration management tool based on Jsonnet
 * [Tanka](https://tanka.dev/) - Composable configuration utility for Kubernetes
 * [Kos](https://github.com/yonahd/kor) - Golang Tool to discover unused Kubernetes Resources
+* [ZeroLog Proxy Converter](https://github.com/ZerologCH/proxy-converter) - Rust/WebAssembly CLI and web tool to migrate Kubernetes Ingress and reverse-proxy configs to Gateway API
 
 Distributions
 -------------
